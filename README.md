@@ -29,7 +29,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-  <img alt="671 commits in the Nightweft repo · 10 languages on nightweft.app · HRN DOC+ APK down from 27 MB to 17 MB · 0.3% CPU share while TFT Kayıt records" src="assets/stats-dark.svg" width="100%">
+  <img alt="732 commits in the Nightweft repo · 10 languages on nightweft.app · HRN DOC+ APK down from 27 MB to 17 MB · 245 automated tests in Defterdar" src="assets/stats-dark.svg" width="100%">
 </picture>
 
 ### `[01]` Featured work
@@ -40,26 +40,27 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/card-nightweft-light.svg">
   <img alt="Nightweft: game price comparison and discovery site, live in 10 languages" src="assets/card-nightweft-dark.svg" width="49%">
 </picture></a>
-<a href="https://github.com/Bugrahanyd/citegrid-ai-visibility"><picture>
+<a href="https://bugrahanyd.github.io/en/#defterdar"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-defterdar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/card-defterdar-light.svg">
+  <img alt="Defterdar: Turkish bookkeeping app for the classroom and small businesses, private code" src="assets/card-defterdar-dark.svg" width="49%">
+</picture></a>
+<a href="https://github.com/HydRaboN/citegrid-ai-visibility"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-citegrid-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/card-citegrid-light.svg">
   <img alt="CiteGrid: audits how visible a website is to AI search engines" src="assets/card-citegrid-dark.svg" width="49%">
 </picture></a>
-<a href="https://github.com/Bugrahanyd/hrn-doc-plus"><picture>
+<a href="https://github.com/HydRaboN/hrn-doc-plus"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-hrndoc-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/card-hrndoc-light.svg">
   <img alt="HRN DOC+: Android tablet app for files, notes and pixel art" src="assets/card-hrndoc-dark.svg" width="49%">
-</picture></a>
-<a href="https://github.com/Bugrahanyd/tft-match-recorder"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-tft-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/card-tft-light.svg">
-  <img alt="TFT Kayıt: tray app that records matches without slowing the game" src="assets/card-tft-dark.svg" width="49%">
 </picture></a>
 </p>
 
 **More public repos**
 
-- [**quick-note**](https://github.com/Bugrahanyd/quick-note): a hotkey note box for Windows; offline speech-to-text that learns from corrected words.<br><sub>C# · Python · faster-whisper</sub>
+- [**quick-note**](https://github.com/HydRaboN/quick-note): a hotkey note box for Windows; offline speech-to-text that learns from corrected words.<br><sub>C# · Python · faster-whisper</sub>
+- [**tft-match-recorder**](https://github.com/Bugrahanyd/tft-match-recorder): a tray app that records matches by itself without slowing the game.<br><sub>C# · ffmpeg · NVENC / AMF</sub>
 - [**dj-mix-analyzer**](https://github.com/Bugrahanyd/dj-mix-analyzer): measures songs' BPM, key and loudness, scores compatibility and makes beat-matched transitions.<br><sub>Python · NumPy · ffmpeg</sub>
 - [**bugrahanyd.github.io**](https://github.com/Bugrahanyd/bugrahanyd.github.io): my portfolio site in Turkish and English.<br><sub>HTML · CSS · JavaScript</sub>
 
@@ -68,7 +69,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img alt="Languages: TypeScript, JavaScript, Python, C#, Kotlin, PowerShell, HTML/CSS. Web and mobile: Next.js, React, Tailwind CSS, React Native, Jetpack Compose, PWA. Backend and infra: Node.js, PostgreSQL, SQLite, Docker, Caddy, Oracle Cloud, node:test, Git/GitHub. Media and AI: ffmpeg, Gemini API, faster-whisper, ML Kit, Claude Code, Antigravity" src="assets/stack-dark.svg" width="100%">
+  <img alt="Languages: TypeScript, JavaScript, Python, C#, Kotlin, PowerShell, HTML/CSS. Web and mobile: Next.js, React, Tailwind CSS, React Native, Jetpack Compose, PWA. Backend and infra: Node.js, PostgreSQL, Prisma, SQLite, Docker, Caddy, Oracle Cloud, Vitest, Playwright, Git/GitHub. Media, game and AI: ffmpeg, Godot, Gemini API, faster-whisper, ML Kit, Claude Code, Antigravity" src="assets/stack-dark.svg" width="100%">
 </picture>
 
 <sub>Only what I have actually used in my projects.</sub>

@@ -43,7 +43,7 @@ Looking for a summer internship in software development (voluntary, flexible len
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/nusha-hrndoc-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/nusha-hrndoc-light.svg">
-    <img alt="HRN DOC+: Android tablet app for files, notes and pixel art. Public code, version 2.2.3, APK cut from 27 MB to 17 MB" src="assets/nusha-hrndoc-light.svg" width="100%">
+    <img alt="HRN DOC+: Android tablet app for files, notes and pixel art. Public code, version 2.2.3; the APK went from 27 MB in 2.0 to 17 MB in 2.1" src="assets/nusha-hrndoc-light.svg" width="100%">
   </picture>
 </a>
 
@@ -71,7 +71,7 @@ Looking for a summer internship in software development (voluntary, flexible len
   <img alt="732 marks, one per commit in the Nightweft repo; 713 of them have Claude as co-author" src="assets/cizik-light.svg" width="100%">
 </picture>
 
-<sub>Each mark is a commit in the Nightweft repo: 713 of 732 have Claude as co-author. Claude Code and Antigravity read the same rulebook and the same memory, and every commit shows which agent wrote it.</sub>
+<sub>Each mark is a commit in the Nightweft repo: 713 of 732 have Claude as co-author. Claude Code and Antigravity read the same rulebook and the same memory. 17 of the 19 red marks are branch merges.</sub>
 
 ## Tools used in these projects
 
